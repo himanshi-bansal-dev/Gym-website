@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: ;
+    overflow-x: hidden;
+    background-color: rgb(225, 231, 233);
+    
+}
+
+  .hero {
+    background-color: transparent;
+    background-image: url(gym-img.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height:450px;
+    margin: 0;
+}
+
+
+#navbar {
+  padding: 3.5vh 2vw;
+  background-color: transparent;
+}
+
+a {
+    background-color: transparent;
+    text-decoration: none;
+    color:rgb(236, 8, 8);
+    margin-right:3vw;
+    font-size: 1rem;
+}
+a:hover {
+    color:rgb(230, 240, 241);
+}
+
+div {
+    margin-left: 1%;
+}
+#hero {
+    background-color: transparent;
+    padding: 10vh 3vw;
+    color: white;
+    list-style-type: none;
+}
+ 
+li {
+    margin-bottom: 1.5vh;
+    font-size: 1.3em;
+    background-color: transparent;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+#btn {
+    text-align: center;
+     background-color: gray;
+     width: 13vw;
+     /* height: 5vh; */
+     border-radius: 25px;
+     text-align: center;
+     padding-top :1.55vh;
+     padding-bottom: 1.55vh;
+     font-size: 1rem;
+}
+
+
+/* button:hover{
+     color: black;
+    background-color: wheat;
+    font-size: 1.2rem;
+} */
+
+
+ #btn:hover {
+    color: black;
+    background-color: wheat;
+    font-size: 1.33rem;
+}
+/* 
+#btn:hover {
+     color: black;
+    background-color: wheat;
+    font-size: 1.2rem;
+} */
+
+
+
+#btn {
+    color: antiquewhite;
+    background-color: gray;
+    text-align: center;
+   
+}
+h2 {
+    margin-left: 2vw;
+    color: rgb(20, 20, 50);
+}
+
+.about {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin-right: 3vw;
+}
+#about-img {
+    background-image: url(about-img.jpg);
+    height: 200px;
+    width: 200px;
+    background-size:contain;
+    background-repeat: no-repeat;
+     flex:0 0 200px;
+
+}
+
+p {
+    margin-left: 1.8vw;
+    font-size:1.2em;
+}
+
+#fitness {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+h5 {
+    margin-left: 1.1vw;
+    font-size: 1.3em;
+    color: rgb(40, 55, 70)
+    ;
+}
+.prgm {
+    height: fit-content;
+    width:750px;
+    padding: 2px;
+    border: 2px dashed black;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+@media (max-width:768px) {
+     .prgm {
+         height: fit-content;
+         width: fit-content;
+     }
+}
+ 
