@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-    background-color: ;
+
     overflow-x: hidden;
     background-color: rgb(225, 231, 233);
     
@@ -20,16 +20,26 @@
     justify-content: space-evenly;
 }
 
+nav, #navbar {
+     position: fixed;
+    top: 0;
+    background:gray;
+    z-index: 1000;
+    width: 100%;
+    color: black;
+    height: 2.5vh;
+}
 
-#navbar {
+
+/* #navbar {
   padding: 3.5vh 2vw;
   background-color: transparent;
-}
+} */
 
 a {
     background-color: transparent;
     text-decoration: none;
-    color:rgb(236, 8, 8);
+    /* color:rgb(236, 8, 8); */
     margin-right:3vw;
     font-size: 1rem;
 }
@@ -128,12 +138,15 @@ p {
     font-size:1.2em;
 }
 
+
 #fitness, .why-choose{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     
 }
+
+
 
 h5 {
     margin-left: 1.1vw;
@@ -148,6 +161,21 @@ h5 {
     border: 2px dashed black;
     margin: 10px;
     border-radius: 15px;
+}
+
+.prgm, .choose, .member, .review {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+   
+}
+
+.prgm:hover, .choose:hover, .member:hover, .review:hover {
+     transform: translateY(-8px);
+}
+h5, p, li, ul {
+    background-color: transparent;
 }
 
 .choose {
@@ -259,6 +287,17 @@ footer {
     align-items: center;
 }
 
+img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    filter: brightness(90%);
+}
+
+img:hover {
+      transform: scale(1.07);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    filter: brightness(110%);
+}
+
 .foot {
     margin: 2.5vh;
 }
@@ -267,6 +306,17 @@ footer {
     align-self: flex-end;
     width: 100%;
     text-align: center;
+}
+
+.card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease;
+}
+
+.card.show {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 @media (max-width:768px) {
